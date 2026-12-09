@@ -1,0 +1,9 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/apache_spark_associate_study.html"
+    }
+  ]
+}
